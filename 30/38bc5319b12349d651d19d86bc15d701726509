@@ -1,0 +1,124 @@
+docs/design/fullduplex.md
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 320-323
+vllm_omni/diffusion/model_metadata.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 115
+vllm_omni/model_executor/models/duo/duplex/data_plane.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-96
+vllm_omni/diffusion/models/duo/kernels.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-379
+vllm_omni/model_executor/models/duo/intent_adapter.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-360
+vllm_omni/diffusion/registry.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 38-39,900-901
+vllm_omni/protocol/duplex/events.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 111,115-116
+vllm_omni/model_executor/models/duo/duplex/__init__.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-2
+vllm_omni/diffusion/models/duo/checkpoint.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-162
+tests/diffusion/models/duo/test_codec.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-50
+vllm_omni/deploy/duo_duplex.yaml
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-62
+vllm_omni/engine/duplex/realtime_events.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 562-563,604-605
+vllm_omni/model_executor/models/duo/h50_connector.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-151
+vllm_omni/model_executor/models/duo/intent.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-181
+vllm_omni/model_executor/models/registry.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 12
+vllm_omni/diffusion/models/duo/__init__.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-3
+tests/model_executor/models/duo/test_duplex_lifecycle.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-254
+vllm_omni/diffusion/models/duo/codec.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-189
+vllm_omni/diffusion/models/duo/transformer.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-182
+vllm_omni/diffusion/models/duo/model_runner.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-43
+docs/serving/realtime_duplex_api.md
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1769
+vllm_omni/model_executor/models/duo/duplex/av_output.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-45
+vllm_omni/diffusion/models/duo/attention_normalize.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-127
+vllm_omni/engine/duplex/session/model_channel.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 29,31,900-901,1069-1074,1902-1904
+vllm_omni/diffusion/models/duo/paged_cache.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-206
+tools/export_duo_distill_adapter.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-100
+vllm_omni/diffusion/models/duo/vae_bridge.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-41
+vllm_omni/diffusion/models/duo/exact_video.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-39
+vllm_omni/model_executor/models/duo/pipeline.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-43
+vllm_omni/model_executor/models/duo/frame_v5.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-206
+vllm_omni/diffusion/models/duo/weights.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-160
+vllm_omni/diffusion/models/duo/assembly.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-144
+vllm_omni/model_executor/models/duo/__init__.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-2
+tests/engine/duplex/test_duplex_events.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 127-128
+vllm_omni/config/pipeline_registry.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 74,209
+vllm_omni/model_executor/models/duo/model_state.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-46
+vllm_omni/diffusion/models/duo/condition.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-26
+vllm_omni/diffusion/models/duo/sampling.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-17
+vllm_omni/model_executor/stage_input_processors/duo.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-56
+vllm_omni/diffusion/models/duo/wire.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-55
+tests/engine/test_duplex_orchestrator.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1358-1424,2422-2425,2447,2465,2467
+vllm_omni/engine/duplex_orchestrator.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 20,32,72,92-93,267-272,574,579,759-785,794-796,860-861,895-900,906-919,1015-1020,1052-1060,1094-1134
+  s_4d1c4c52abb454::t_e541695cd610f8 1135
+vllm_omni/diffusion/models/duo/parallel.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-19
+vllm_omni/model_executor/models/duo/token_mask.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-47
+vllm_omni/engine/duplex/plugin.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 431-433,470-471,651-656,881,886-887
+vllm_omni/diffusion/models/duo/contracts.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-213
+vllm_omni/diffusion/models/duo/pipeline.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-430
+vllm_omni/model_executor/models/duo/duplex/input.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-154
+vllm_omni/model_executor/models/duo/duplex/plugin.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-443
+vllm_omni/model_executor/models/duo/duplex/session.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-61
+vllm_omni/diffusion/models/duo/attention.py
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-130
+docs/user_guide/examples/online_serving/duo/README.md
+  s_4d1c4c52abb454::t_8ed838dc8c68f9 1-128
+docs/user_guide/examples/online_serving/duo/session.json
+  s_4d1c4c52abb454::t_30abc4d151386e 1-12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.4",
+  "base_commit_sha": "3038bc5319b12349d651d19d86bc15d701726509",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Yuxin Ma <yuxin.myx@antgroup.com>"
+    }
+  }
+}
