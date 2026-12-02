@@ -1,0 +1,66 @@
+vllm_omni/diffusion/models/duo/pipeline.py
+  s_4d1c4c52abb454::t_00d8fcc1401b4b 90,122,195,359
+  s_4d1c4c52abb454::t_4c9983f4d3a85e 156-157
+tests/model_executor/models/duo/test_duplex_lifecycle.py
+  s_4d1c4c52abb454::t_a004c31c3e8fe5 257
+  s_4d1c4c52abb454::t_cbeec2669b783c 260
+  s_4d1c4c52abb454::t_fa379e6d57244c 289-291
+  s_4d1c4c52abb454::t_96969fc4644568 262
+  s_4d1c4c52abb454::t_ce7762a773e3d3 255-256,258-259,261,263-288,292-311
+vllm_omni/model_executor/models/duo/duplex/plugin.py
+  s_4d1c4c52abb454::t_1e725c5d93f239 413
+  s_4d1c4c52abb454::t_767bc2ad88bcd2 95,98,101-103,105-106,108-111,117,119-122,131-135
+  s_4d1c4c52abb454::t_a004c31c3e8fe5 136-137
+vllm_omni/config/environment_variable_inventory.py
+  s_4d1c4c52abb454::t_767bc2ad88bcd2 213
+vllm_omni/lora/capability.py
+  s_4d1c4c52abb454::t_767bc2ad88bcd2 424-425,544
+vllm_omni/engine/duplex_orchestrator.py
+  s_4d1c4c52abb454::t_cbeec2669b783c 1023-1035
+  s_4d1c4c52abb454::t_fa379e6d57244c 1156-1160
+  s_4d1c4c52abb454::t_00d8fcc1401b4b 93,1022,1036-1037,1111-1116,1122-1129,1131-1137,1140,1155,1161,1165-1169
+  s_4d1c4c52abb454::t_4c9983f4d3a85e 1117-1121,1130
+vllm_omni/diffusion/models/duo/codec.py
+  s_4d1c4c52abb454::t_00d8fcc1401b4b 104,121,125-126,129,171
+tests/diffusion/models/duo/test_codec.py
+  s_4d1c4c52abb454::t_a004c31c3e8fe5 98
+  s_4d1c4c52abb454::t_1e725c5d93f239 16-47
+  s_4d1c4c52abb454::t_ce7762a773e3d3 5,84-92,95-97,99-114,118-126
+  s_4d1c4c52abb454::t_fa379e6d57244c 115-117
+  s_4d1c4c52abb454::t_96969fc4644568 93-94
+docs/design/fullduplex.md
+  s_4d1c4c52abb454::t_ce7762a773e3d3 324-326
+docs/configuration/environment_variables.md
+  s_4d1c4c52abb454::t_767bc2ad88bcd2 233,242,251-254
+tests/engine/test_duplex_orchestrator.py
+  s_4d1c4c52abb454::t_0b8a37e54e83a9 1409
+  s_4d1c4c52abb454::t_fa379e6d57244c 1456
+  s_4d1c4c52abb454::t_ce7762a773e3d3 1459-1462
+  s_4d1c4c52abb454::t_9af3626eda1504 1370-1408,1410-1411
+  s_4d1c4c52abb454::t_2ab2977b917245 1369
+vllm_omni/diffusion/models/duo/model_runner.py
+  s_4d1c4c52abb454::t_4c9983f4d3a85e 45
+  s_4d1c4c52abb454::t_00d8fcc1401b4b 18,41
+vllm_omni/diffusion/models/duo/assembly.py
+  s_4d1c4c52abb454::t_1e725c5d93f239 26,33-34,91,114-115
+docs/user_guide/examples/online_serving/duo/README.md
+  s_4d1c4c52abb454::t_1e725c5d93f239 82-87
+docs/user_guide/examples/online_serving/duo/session.json
+  s_4d1c4c52abb454::t_1e725c5d93f239 7
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "73b81d30ad4433d48e47274d9275bd76be8b0edb",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Yuxin Ma <yuxin.myx@antgroup.com>"
+    }
+  }
+}
