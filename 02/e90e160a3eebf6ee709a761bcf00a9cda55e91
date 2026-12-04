@@ -1,0 +1,21 @@
+recipes/inclusionAI/Duo-CUDA.md
+  s_4d1c4c52abb454::t_537386875d33f8 1-61
+recipes/README.md
+  s_4d1c4c52abb454::t_537386875d33f8 88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "02e90e160a3eebf6ee709a761bcf00a9cda55e91",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Yuxin Ma <yuxin.myx@antgroup.com>"
+    }
+  }
+}
