@@ -1,0 +1,31 @@
+vllm_omni/engine/duplex_orchestrator.py
+  s_4d1c4c52abb454::t_88fe11bbf89ce0 576
+  s_4d1c4c52abb454::t_fddbd13c8c1de5 122,1156,1163,1165,1167,1184-1186,1189-1201,1203-1211
+  s_4d1c4c52abb454::t_b2b510c82c9cf4 1202
+tests/engine/test_duplex_model_sessions.py
+  s_4d1c4c52abb454::t_5876f145b8b27d 1-3,5-51,55-95
+  s_4d1c4c52abb454::t_62809a0641e279 4,96-110,112-123,131-132,134-139
+  s_4d1c4c52abb454::t_35a08471b5ad5e 111,124-130,133,140-142
+  s_4d1c4c52abb454::t_38f5c77fcae29d 52-54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "cf6cb9270e2ffef881d256d696589ce7c1d78242",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Yuxin Ma <yuxin.myx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_35a08471b5ad5e": 74,
+    "t_62809a0641e279": 74,
+    "t_b2b510c82c9cf4": 74
+  }
+}
