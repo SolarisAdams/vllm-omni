@@ -1,0 +1,37 @@
+vllm_omni/engine/duplex_orchestrator.py
+  s_4d1c4c52abb454::t_88fe11bbf89ce0 576
+  s_4d1c4c52abb454::t_b2b510c82c9cf4 1202
+  s_4d1c4c52abb454::t_fddbd13c8c1de5 1156,1165,1167,1185-1186,1189-1194,1196-1201,1203-1211
+  s_4d1c4c52abb454::t_27b09fb5d4ad27 122,1163,1184,1195
+tests/engine/test_duplex_model_sessions.py
+  s_4d1c4c52abb454::t_35a08471b5ad5e 128,141-147,150,157-159
+  s_4d1c4c52abb454::t_38f5c77fcae29d 52-54
+  s_4d1c4c52abb454::t_5876f145b8b27d 1-3,5-51,55-69,71-92
+  s_4d1c4c52abb454::t_62809a0641e279 4,116-127,129-140,148-149,151-156
+  s_4d1c4c52abb454::t_27b09fb5d4ad27 70
+  s_4d1c4c52abb454::t_a1cdf3a1cff1b2 93-95,98-115
+  s_4d1c4c52abb454::t_858ec3a52fff3a 96-97
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "d8d4e3250a1c3800d371c433081634c1f9538331",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": null
+    }
+  },
+  "trace_turns": {
+    "t_27b09fb5d4ad27": 75,
+    "t_35a08471b5ad5e": 74,
+    "t_62809a0641e279": 74,
+    "t_a1cdf3a1cff1b2": 75,
+    "t_b2b510c82c9cf4": 74
+  }
+}
