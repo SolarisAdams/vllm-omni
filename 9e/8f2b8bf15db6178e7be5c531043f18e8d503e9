@@ -1,0 +1,22 @@
+tests/diffusion/models/minimax_h3/test_minimax_h3_vae_decode_revert.py
+  s_4d1c4c52abb454::t_a1620e9399c52f 12-13,131-133,135,142-144
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "9e8f2b8bf15db6178e7be5c531043f18e8d503e9",
+  "prompts": {},
+  "sessions": {
+    "s_4d1c4c52abb454": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1d42c-34d8-7092-843b-201ad48bbbfb",
+        "model": "gpt-6.2-sol"
+      },
+      "human_author": "Yuxin Ma <yuxin.myx@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_a1620e9399c52f": 99
+  }
+}
